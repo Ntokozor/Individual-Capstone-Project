@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8">
+	<meta http-equiv="x-ua-compatible" content="IE=edge">
+	<meta name="author" content="Ntokozo Radebe">
+	<meta name="description" content="Notable Sockwear Landing Page">
+
+	<!-- Font Imports -->
+	<link rel="stylesheet" href="https://use.typekit.net/gmv6nzn.css">
+
+	<!-- Core Style -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Font Icons -->
+	<link rel="stylesheet" href="css/font-icons.css">
+
+	<!-- Plugins/Components CSS -->
+	<link rel="stylesheet" href="css/swiper.css">
+
+	<!-- Niche Demos -->
+	<link rel="stylesheet" href="demos/speaker/speaker.css">
+
+	<!-- Custom CSS -->
+	<link rel="stylesheet" href="css/custom.css">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Document Title
+	============================================= -->
+	<title> Notable Sockwear</title>
+
+</head>
+
+<body class="stretched">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper">
+
+		<!-- Modal -->
+		<div class="modal d-none animated fadeInUpSmall faster" id="speakerModal" tabindex="-1" role="dialog"
+			aria-hidden="true">
+			<div class="modal-dialog modal-dialog-centered ms-md-4 me-md-auto align-items-end"
+				style="max-width: 48rem;">
+				<div class="modal-content shadow border-0 overflow-hidden" style="border-radius: 20px;">
+					<div class="card border-0">
+						<div class="row justify-content-between g-0">
+							<div class="col-sm-5"
+								style="background: url('demos/speaker/images/modal.jpg') no-repeat center center / cover; min-height: 200px;">
+							</div>
+							<div class="col-sm-6">
+								<div class="card-body p-5">
+									<p class="mb-2 color small">Get 20% off* your first Order</p>
+									<h3 class="card-title lh-sm mb-3">Bring your Music at your home</h3>
+									<p class="fw-normal text-smaller op-06">Professionally evolve intermandated
+										e-business rather than bricks-and-clicks markets.</p>
+									<div class="subscribe-widget" data-loader="button">
+										<div class="widget-subscribe-form-result"></div>
+										<form id="widget-subscribe-form-modal" action="include/subscribe.php"
+											method="post" class="mb-0">
+											<div class="input-group">
+												<input type="email" id="widget-subscribe-form-modal-email"
+													name="widget-subscribe-form-modal-email"
+													class="form-control required email"
+													placeholder="Enter your Email Address">
+												<button class="btn btn-dark h-bg-color border-0" type="submit"><i
+														class="bi-arrow-right"></i></button>
+											</div>
+										</form>
+									</div>
+									<button type="button" class="btn-close p-3 position-absolute top-0 end-0"
+										data-bs-dismiss="modal" aria-label="Close"></button>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="header-size-sm" data-sticky-shrink="false">
+			<div id="header-wrap" class="border-bottom-0">
+				<div class="container">
+					<div class="header-row justify-content-lg-between">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo" class="me-lg-0">
+							<img src="Header.jpg" alt="Header" style="width:80px;height:80px;">
+							<a href="index.html">Notable Sockwear<span class="color">.</span></a>
+						</div><!-- #logo end -->
+
+						<div class="header-misc">
+
+							<!-- Top Cart
+							============================================= -->
+							<div id="top-cart" class="header-misc-icon me-3">
+								<a href="#" id="top-cart-trigger"><i class="bi-basket3"></i></a>
+								<div class="top-cart-content">
+									<div class="top-cart-title">
+										<h4 class="fw-normal">Shopping Cart</h4>
+									</div>
+									<div class="top-cart-items py-4">
+										<p class="mb-0">Ohh! Your Basket is empty.</p>
+									</div>
+									<div class="top-cart-action">
+										<a href="#" class="button button-small bg-color color bg-opacity-10 m-0">Go to
+											Shop</a>
+										<span class="top-checkout-price">R0.00</span>
+									</div>
+								</div>
+							</div><!-- #top-cart end -->
+
+							<!-- Top Account
+							============================================= -->
+							<div class="header-misc-icon top-account">
+								<a href="#" data-bs-toggle="dropdown" data-bs-offset="0,20" data-bs-auto-close="true"
+									aria-haspopup="true" aria-expanded="false"><i class="bi-person-circle"></i></a>
+								<div class="dropdown-menu dropdown-menu-end px-2 m-0">
+									<a class="dropdown-item py-2 fw-medium h-bg-tranparent font-primary" href="#"><i
+											class="bi-bag-check me-2"></i>Your Orders</a>
+									<a class="dropdown-item py-2 fw-medium h-bg-tranparent font-primary" href="#"><i
+											class="bi-person me-2"></i>Your Profile</a>
+								</div>
+							</div>
+
+						</div>
+
+						<div class="primary-menu-trigger">
+							<button class="cnvs-hamburger" type="button" title="Open Mobile Menu">
+								<span class="cnvs-hamburger-box"><span class="cnvs-hamburger-inner"></span></span>
+							</button>
+						</div>
+
+						<nav class="primary-menu">
+
+							<ul class="menu-container">
+								<li class="menu-item current"><a class="menu-link" href="#">
+										<div>Home</div>
+									</a></li>
+								<li class="menu-item"><a class="menu-link" href="#">
+										<div>Products</div>
+								<li class="menu-item"><a class="menu-link" href="#">
+										<div>Shop</div>
+									</a>
+								<li class="menu-item"><a class="menu-link" href="#">
+										<div>About</div>
+									</a></li>
+								<li class="menu-item"><a class="menu-link" href="#">
+										<div>Contact</div>
+									</a></li>
+							</ul>
+
+						</nav><!-- #primary-menu end -->
+
+						<form class="top-search-form" action="search.html" method="get">
+							<input type="text" name="q" class="form-control" value=""
+								placeholder="Type &amp; Hit Enter.." autocomplete="off">
+						</form>
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+
+		<!-- Hero
+		============================================= -->
+		<section id="slider" class="slider-element py-5 mt-lg-5">
+
+			<div class="container">
+				<div class="row flex-sm-row-reverse justify-content-center justify-content-lg-between col-mb-80">
+					<div class="col-lg-6 col-8">
+						<div class="dotted-bg">
+							<img src="Hero 3.webp" alt="Hero" width="550" height="450">
+							<class="d-flex z-1 ms-auto w-100 position-relative" style="border-radius: 2rem;">
+						</div>
+					</div>
+					<div class="col-lg-6">
+						<h3 class="color fs-5 mb-3">Make Your Steps More Stylish</h3>
+						<h1 class="display-3 text-stretch">Socks That Believe in Comfort, <br> Not Just Quantity.</h1>
+						<p class="mb-5 text-larger font-primary me-3">Step into a world where fashion meets function.
+							Our socks are designed to keep you moving in style—crafted with care, built for comfort, and
+							made to last.</p>
+						<div class="d-flex align-items-center mb-6">
+							<a href="#"
+								class="button button-xlarge bg-opacity-10 bg-color color ms-0 px-5 px-md-6 py-3 m-0">Shop
+								Now</a>
+							<small class="ms-4 op-06 font-primary">Starting at R99 only.</small>
+						</div>
+
+						<div class="row col-mb-30">
+							<div class="col-6">
+								<div class="counter fw-normal text-dark"><span data-from="1" data-to="100"
+										data-refresh-interval="10" data-speed="1000"></span>%</div>
+								<h4 class="fw-normal mb-0">Premium Quality</h4>
+								<span class="fw-light op-05">Soft, durable, and breathable fabrics.</span>
+							</div>
+
+							<div class="col-6">
+								<div class="counter fw-normal text-dark"><span data-from="1" data-to="100"
+										data-refresh-interval="4" data-speed="1000"></span>+</div>
+								<h4 class="fw-normal mb-0">Styles Available</h4>
+								<span class="fw-light op-05">From casual to sporty, we’ve got you covered.</span>
+							</div>
+
+							<div class="col-6">
+								<div class="counter fw-normal text-dark"><span data-from="1" data-to="100"
+										data-refresh-interval="10" data-speed="1000"></span>+</div>
+								<h4 class="fw-normal mb-0">Designs</h4>
+								<span class="fw-light op-05">Unique patterns to match every mood and outfit.</span>
+							</div>
+
+							<div class="col-6">
+								<div class="counter fw-normal text-dark"><span data-from="1" data-to="99"
+										data-refresh-interval="10" data-speed="1000"></span>%</div>
+								<h4 class="fw-normal mb-0">Customer Satisfaction</h4>
+								<span class="fw-light op-05">Trusted by happy feet worldwide.</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</section>
+
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap pb-0 pt-0 pt-lg-5">
+
+				<div class="section section-1-bg my-0">
+					<div class="container py-0 py-lg-6">
+						<div class="row justify-content-between col-mb-80">
+
+							<div class="col-lg-4">
+								<h2>Socks Believe in Comfort, Not Just Quantity.</h2>
+								<p class="mb-5 text-larger font-primary me-3">Confidently step into every moment with
+									style and ease. Thoughtfully designed for all-day wear, our socks blend fashion with
+									function.</p>
+								<a href="#"
+									class="button button-dark bg-dark bg-opacity-10 text-dark h-bg-color m-0 px-4 py-2">View
+									More</a>
+							</div>
+
+							<div class="col-lg-8 mb-lg-6">
+								<div class="row g-5 justify-content-end">
+									<div class="col-sm-6 col-lg-5">
+										<i class="fs-2 mb-3 color bi bi-emoji-smile"></i> <!--icon-->
+										<h4 class="fw-normal text-uppercase ls-2 mb-3">Ultra-Soft Comfort <small
+												class="fw-light h6 align-text-top op-05">&reg;</small></h4>
+										<p class="fw-light op-08">Experience socks that combine style, durability, and
+											all-day comfort. Designed to keep your feet fresh, cozy, and supported
+											wherever life takes you.</p>
+									</div>
+
+									<div class="col-sm-6 col-lg-5">
+										<i class="fs-2 mb-3 color bi bi-wind"></i> <!--icon-->
+										<h4 class="fw-normal text-uppercase ls-2 mb-3">Breathable Fabric</h4>
+										<p class="fw-light op-08">Enjoy all-day freshness with socks crafted from
+											premium, breathable materials that keep your feet cool, dry, and
+											comfortable..</p>
+									</div>
+
+									<div class="col-sm-6 col-lg-5">
+										<i class="fs-2 mb-3 color bi bi-moisture"></i> <!--icon-->
+										<h4 class="fw-normal text-uppercase ls-2 mb-3">Moisture Control</h4>
+										<p class="fw-light op-08">Stay confident all day with socks designed to wick
+											away sweat, keeping your feet dry, fresh, and comfortable in every step.</p>
+									</div>
+
+									<div class="col-sm-6 col-lg-5">
+										<i class="fs-2 mb-3 color bi bi-hourglass-split"></i> <!--icon-->
+										<h4 class="fw-normal text-uppercase ls-2 mb-3">All-Day Comfort</h4>
+										<p class="fw-light op-08">Step with ease from morning to night. Our socks are
+											built for long-lasting wear, giving you unmatched comfort hour after hour.
+										</p>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="section py-0 mt-0 slider-element swiper_wrapper bg-dark dark customjs noice-effect">
+
+					<div class="swiper-container swiper-parent">
+						<div class="swiper-wrapper">
+							<div class="swiper-slide">
+								<div class="row g-0 align-items-stretch">
+									<div
+										class="col-md-6 swiper-slide-info my-6 d-flex justify-content-center flex-column">
+										<div class="px-4 px-sm-5 px-lg-6 position-relative">
+											<div class="dotted-bg pos-left"
+												style="--cnvs-dotted-opacity: .3; --cnvs-dotted-top: 10px; --cnvs-dotted-left: 30px; --cnvs-dotted-size: 90px;">
+											</div>
+											<div class="z-1 position-relative">
+												<h2 class="display-5">All-Around Comfort</h2>
+												<p class="op-09 fw-light mb-5">Wrap your feet in softness that feels great in every step, giving you a perfect fit and comfort from heel to toe.</p>
+												<ul class="list-unstyled fw-light mb-0">
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i> 360
+														Comfort</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Boundary-pushing designs</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Premium Fabric Quality</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Made to fit anywhere</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+
+									<!-- Slide Background -->
+									<div class="col-md-6">
+										<div class="swiper-slide-bg"
+											style="background-image: url('slider 1.jpg');"></div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="row g-0 align-items-stretch">
+									<div
+										class="col-md-6 swiper-slide-info my-6 d-flex justify-content-center flex-column">
+										<div class="px-4 px-sm-5 px-lg-6 position-relative">
+											<div class="dotted-bg pos-left"
+												style="--cnvs-dotted-opacity: .3; --cnvs-dotted-top: 10px; --cnvs-dotted-left: 30px; --cnvs-dotted-size: 90px;">
+											</div>
+											<div class="z-1 position-relative">
+												<h2 class="display-5">Multiple Styles</h2>
+												<p class="op-09 fw-light mb-5">Choose from a wide range of colors, patterns, and designs to match every outfit and occasion.</p>
+												<ul class="list-unstyled fw-light mb-0">
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														From work to workouts, we’ve got a pair for every moment.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Enjoy a smooth experience on mobile, tablet, or desktop.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Smart recommendations to match your unique style.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Designed to suit any outfit, season, or mood.</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-md-6">
+										<div class="swiper-slide-bg"
+											style="background-image: url('Slider 2.avif');"></div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="row g-0 align-items-stretch">
+									<div
+										class="col-md-6 swiper-slide-info my-6 d-flex justify-content-center flex-column">
+										<div class="px-4 px-sm-5 px-lg-6 position-relative">
+											<div class="dotted-bg pos-left"
+												style="--cnvs-dotted-opacity: .3; --cnvs-dotted-top: 10px; --cnvs-dotted-left: 30px; --cnvs-dotted-size: 90px;">
+											</div>
+											<div class="z-1 position-relative">
+												<h2 class="display-5">Sock Haven.</h2>
+												<p class="op-09 fw-light mb-5">Create exactly what you need for your ultimate sock shopping experience. Browse our wide range of styles, fabrics, and collections — then mix, match, and order with ease.</p>
+												<ul class="list-unstyled fw-light mb-0">
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Shop from your Mobile</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Private & Secure Checkout</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Real-Time Stock & Style Updates</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Premium Quality Guaranteed</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-md-6">
+										<div class="swiper-slide-bg"
+											style="background-image: url('slider\ 3.jpg');"></div>
+									</div>
+								</div>
+							</div>
+							<div class="swiper-slide">
+								<div class="row g-0 align-items-stretch">
+									<div
+										class="col-md-6 swiper-slide-info my-6 d-flex justify-content-center flex-column">
+										<div class="px-4 px-sm-5 px-lg-6 position-relative">
+											<div class="dotted-bg pos-left"
+												style="--cnvs-dotted-opacity: .3; --cnvs-dotted-top: 10px; --cnvs-dotted-left: 30px; --cnvs-dotted-size: 90px;">
+											</div>
+											<div class="z-1 position-relative">
+												<h2 class="display-5">Extended Collection</h2>
+												<p class="op-09 fw-light mb-5">Find exactly what you need to complete your look. Explore our full range of premium socks — designed for comfort, style, and every occasion.</p>
+												<ul class="list-unstyled fw-light mb-0">
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Made with high-quality fabrics that keep your feet happy all day.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Reliable, quick shipping straight to your door.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i> From timeless classics to bold statements.</li>
+													<li class="mt-2"><i class="bi-check-circle-fill me-2 color"></i>
+														Perfect fit for everyone.</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+									<div class="col-md-6">
+										<div class="swiper-slide-bg"
+											style="background-image: url('Slider\ 4.webp');"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Swiper Thumbs -->
+					<div class="row g-0 justify-content-end align-items-end swiper-thumb-wrap">
+						<div class="col-md-6">
+							<div class="swiper-button-next text-white"></div>
+							<div class="swiper-button-prev text-white"></div>
+							<div class="swiper-thumb">
+								<div class="swiper-wrapper">
+									<div class="swiper-slide">
+										<img src="slider 1.jpg" alt="...">
+									</div>
+									<div class="swiper-slide">
+										<img src="Slider 2.avif" alt="...">
+									</div>
+									<div class="swiper-slide">
+										<img src="slider 3.jpg" alt="...">
+									</div>
+									<div class="swiper-slide">
+										<img src="Slider 4.webp" alt="...">
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				
+		<!--About Us-->
+		<section id="#aboutus">
+			<div class="content-wrap">
+				<div class="container">
+
+					<div class="row col-mb-50 mb-0">
+
+						<h2 class="customh2" style="font-size: 400%;"> About<span>Us</span>.</h2>
+
+						<div class="col-lg-4">
+
+							<div class="heading-block fancy-title border-bottom-0 title-bottom-border">
+								<h4>Why choose <span>Us</span>.</h4>
+							</div>
+
+							<p>Step into comfort and style with our premium socks. Designed for everyday wear, each pair combines quality materials, bold designs, and a perfect fit. Whether you’re dressing up, working out, or lounging at home, our collection keeps your feet happy and your outfit on point. Discover the difference — one step at a time.</p>
+
+						</div>
+
+						<div class="col-lg-4">
+
+							<div class="heading-block fancy-title border-bottom-0 title-bottom-border">
+								<h4>Our <span>Mission</span>.</h4>
+							</div>
+
+							<p>Discover socks that combine comfort, quality, and style. From everyday essentials to bold statement pieces, our collection is designed to keep your feet happy and your outfits complete. Shop effortlessly online and find the perfect pair for every season, occasion, and personality.</p>
+
+						</div>
+
+						<div class="col-lg-4">
+
+							<div class="heading-block fancy-title border-bottom-0 title-bottom-border">
+								<h4>What we <span>Do</span>.</h4>
+							</div>
+
+							<p>Step into a world of comfort and style with our premium socks. Crafted from high-quality materials, each pair is designed to keep your feet feeling great all day. Whether you prefer classic designs or bold patterns, we’ve got the perfect socks to match your personality and every occasion. Shopping is simple, fast, and delivered straight to your door.</p>
+
+						</div>
+
+					</div>
+
+				</div>
+
+				<div class="section m-0">
+					<div class="container">
+
+						<div class="row col-mb-50">
+
+							<div class="col-sm-6 col-lg-3 text-center" data-animate="bounceIn">
+								<i class="i-plain i-xlarge mx-auto bi bi-bag"></i>
+								<div class="counter counter-lined"><span data-from="100" data-to="846" data-refresh-interval="50" data-speed="2000"></span>K+</div>
+								<h5>Pairs of Socks Sold</h5>
+							</div>
+
+							<div class="col-sm-6 col-lg-3 text-center" data-animate="bounceIn" data-delay="200">
+								<i class="i-plain i-xlarge mx-auto mb-0 bi bi-palette2"></i>
+								<div class="counter counter-lined"><span data-from="3000" data-to="15360" data-refresh-interval="100" data-speed="2500"></span>+</div>
+								<h5>Pairs Crafted for Every Style</h5>
+							</div>
+
+							<div class="col-sm-6 col-lg-3 text-center" data-animate="bounceIn" data-delay="400">
+								<i class="i-plain i-xlarge mx-auto mb-0 bi bi-box2-heart"></i>
+								<div class="counter counter-lined"><span data-from="10" data-to="253450" data-refresh-interval="25" data-speed="3500"></span>+</div>
+								<h5>Socks Ready to Step Out</h5>
+							</div>
+
+							<div class="col-sm-6 col-lg-3 text-center" data-animate="bounceIn" data-delay="600">
+								<i class="i-plain i-xlarge mx-auto mb-0 bi-clock"></i>
+								<div class="counter counter-lined"><span data-from="60" data-to="156212240" data-refresh-interval="30" data-speed="2700"></span>+</div>
+								<h5>Hours Spent Perfecting Every Pair</h5>
+							</div>
+
+						</div>
+
+					</div>
+				</div>
+		
+				<!-- Contact Form Overlay
+					============================================= -->
+					<div class="contact-form-overlay col-md-8 offset-md-2 p-5">
+
+						<div class="fancy-title title-border">
+							<h2 class="customh2">Contact Us</h2>
+						</div>
+
+						<div class="form-widget">
+
+							<div class="form-result"></div>
+
+							<!-- Contact Form
+							============================================= -->
+							<form class="row mb-0" id="template-contactform" name="template-contactform" action="include/form.php" method="post">
+
+								<div class="col-md-6 form-group">
+									<label for="template-contactform-name">Name <small>*</small></label>
+									<input type="text" id="template-contactform-name" name="template-contactform-name" value="" class="form-control required">
+								</div>
+
+								<div class="col-md-6 form-group">
+									<label for="template-contactform-email">Email <small>*</small></label>
+									<input type="email" id="template-contactform-email" name="template-contactform-email" value="" class="required email form-control">
+								</div>
+
+								<div class="w-100"></div>
+
+								<div class="col-md-6 form-group">
+									<label for="template-contactform-phone">Phone</label>
+									<input type="text" id="template-contactform-phone" name="template-contactform-phone" value="" class="form-control">
+								</div>
+
+								<div class="col-md-6 form-group">
+									<label for="template-contactform-service">Type of Enquiry</label>
+									<select id="template-contactform-service" name="template-contactform-service" class="form-select">
+										<option value="">-- Select One --</option>
+										<option value="products">New Products</option>
+										<option value="returns">Returns</option>
+										<option value="tracking">Tracking Order Status</option>
+										<option value="stock">Looking for an Item in stock</option>
+									</select>
+								</div>
+
+								<div class="w-100"></div>
+
+								<div class="col-12 form-group">
+									<label for="template-contactform-subject">Subject <small>*</small></label>
+									<input type="text" id="template-contactform-subject" name="subject" value="" class="required form-control">
+								</div>
+
+								<div class="col-12 form-group">
+									<label for="template-contactform-message">Message <small>*</small></label>
+									<textarea class="required form-control" id="template-contactform-message" name="template-contactform-message" rows="6" cols="30"></textarea>
+								</div>
+
+								<div class="col-12 form-group d-none">
+									<input type="text" id="template-contactform-botcheck" name="template-contactform-botcheck" value="" class="form-control">
+								</div>
+
+								<div class="col-12 form-group">
+									<button class="button button-3d m-0" type="submit" id="template-contactform-submit" name="template-contactform-submit" value="submit">Send Message</button>
+								</div>
+
+								<input type="hidden" name="prefix" value="template-contactform-">
+
+							</form>
+						</div>
+
+						<div class="line"></div>
+
+						<div class="row col-mb-50">
+
+							<!-- Contact Info
+							============================================= -->
+							<div class="col-md-4">
+								<address>
+									<strong>Headquarters:</strong><br>
+									28 Debry Ave, Suite 48<br>
+									Randburg, 2194<br>
+								</address>
+								<abbr title="Phone Number"><strong>Phone:</strong></abbr> +27 (11) 982 3845<br>
+								<abbr title="Email Address"><strong>Email:</strong></abbr> info@notables.co.za
+							</div><!-- Contact Info End -->
+
+		<!-- Footer-->
+		<footer id="footer" class="bg-white border-0">
+			<div class="container">
+
+				<!-- Footer Widgets
+				============================================= -->
+				<div class="footer-widgets-wrap">
+
+					<div class="row justify-content-center text-center col-mb-50">
+						<div class="col-lg-5 col-md-10">
+							<h2>Follow Us if you want to know how magical our<span> <u>socks</u> </span>really are.</h2>
+
+							<div class="d-flex justify-content-center">
+								<a href="#"
+									class="social-icon si-small text-light bg-color bg-opacity-10 color h-bg-facebook border-0">
+									<i class="fa-brands fa-facebook-f"></i>
+									<i class="fa-brands fa-facebook-f"></i>
+								</a>
+
+								<a href="#"
+									class="social-icon si-small text-light bg-color bg-opacity-10 color h-bg-twitter border-0">
+									<i class="fa-brands fa-twitter"></i>
+									<i class="fa-brands fa-twitter"></i>
+								</a>
+
+								<a href="#"
+									class="social-icon si-small text-light bg-color bg-opacity-10 color h-bg-pinterest border-0">
+									<i class="fa-brands fa-pinterest-p"></i>
+									<i class="fa-brands fa-pinterest-p"></i>
+								</a>
+
+								<a href="#"
+									class="social-icon si-small text-light bg-color bg-opacity-10 color h-bg-instagram border-0">
+									<i class="bi-instagram"></i>
+									<i class="bi-instagram"></i>
+								</a>
+							</div>
+
+						</div>
+
+					</div>
+
+			
+							<div class="widget">
+
+								<h4 class="text-transform-none ls-0 fw-medium fs-5 font-body"><u>Need Help?</u></h4>
+
+								<ul class="list-unstyled">
+									<li class="mb-2"><a class="text-dark" href="#"><i
+												class="me-3 color bi-telephone-fill"></i>+27 (11) 982 3845</a></li>
+									<li class="mb-2"><a class="text-dark" href="#"><i
+												class="me-3 color bi-envelope-fill"></i>info@notables.co.za</a></li>
+									<li class="mb-2"><i class="me-3 color bi-calendar-week-fill"></i>Mon- Sat | 09:00 -
+										18:00</li>
+									<li><i class="me-3 color bi-calendar-x-fill"></i>Sunday Closed</li>
+								</ul>
+
+							</div>
+
+						</div>
+
+					</div>
+
+					<div class="row justify-content-center mt-5">
+						<div class="col-auto">
+							<div class="card border-color op-04">
+								<div class="card-body py-3 px-4">
+									<small class="">&copy; 2025 All Rights Reserved by Notables Inc.</small>
+								</div>
+							</div>
+						</div>
+					</div>
+
+				</div><!-- .footer-widgets-wrap end -->
+
+			</div>
+
+		</footer><!-- #footer end -->
+
+	</div><!-- #wrapper end -->
+
+	<!-- Go To Top
+	============================================= -->
+	<div id="gotoTop" data-mobile="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+			<circle cx="50" cy="50" r="40"></circle>
+		</svg></div>
+
+	<!-- JavaScripts
+	============================================= -->
+	<script src="js/jquery.js"></script>
+	<script src="js/functions.js"></script>
+
+	<script>
+		window.addEventListener('pluginSwiperReady', () => {
+			var swiperThumb = new Swiper(".swiper-thumb", {
+				spaceBetween: 10,
+				slidesPerView: 4,
+				allowTouchMove: true,
+				freeMode: true,
+				watchSlidesProgress: true,
+			});
+			var swiperContainer = new Swiper(".swiper-container", {
+				spaceBetween: 10,
+				allowTouchMove: true,
+				navigation: {
+					nextEl: ".swiper-button-next",
+					prevEl: ".swiper-button-prev",
+				},
+				thumbs: {
+					swiper: swiperThumb,
+				},
+			});
+
+			//GotoTop
+			var cssPosGotoTop = getComputedStyle(document.querySelector('#gotoTop'));
+			var canvasPageScrollPos = (cssPosGotoTop.getPropertyValue('--cnvs-gotoTop-scroll'));
+			var canvasbodyHeight = document.body.offsetHeight;
+
+			window.addEventListener('scroll', function () {
+				var scrollPercent = (jQuery(window).scrollTop()) / ((jQuery(document).height()) - (jQuery(window).height()));
+				var getPercent = Math.round(scrollPercent * 100);
+
+				document.querySelector('#gotoTop').style.setProperty('--cnvs-gotoTop-scroll', (260 - (2.6 * getPercent)));
+			});
+		});
+
+		window.onload = () => {
+			const container = document.getElementById("speakerModal");
+			const modal = new bootstrap.Modal(container);
+			modal.show();
+		};
+	</script>
+
+</body>
+
+</html>
